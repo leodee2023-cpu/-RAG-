@@ -1,0 +1,27 @@
+{
+  "seed": 20260920,
+  "corpus_chunks": 433,
+  "raw_questions": 1299,
+  "unique_questions": 1281,
+  "unmatched_questions": 0,
+  "split_questions": {
+    "train": 904,
+    "dev": 192,
+    "test": 185
+  },
+  "split_groups": {
+    "train": 274,
+    "dev": 59,
+    "test": 59
+  },
+  "cross_split_group_overlap": 0,
+  "cross_split_exact_query_overlap": 0,
+  "corpus_sha256": "8e8ef5799ff9acdb5f7d0975da7eefb94e7da427ed3c19b5363ad4e03f47dcc9",
+  "limitations": [
+    "原问题是同一手册生成的合成问题，结果不等于真实用户线上效果。",
+    "按证据组、相邻连续重叠和规范化重复问题隔离；未保证跨非相邻片段的语义去重。",
+    "原仓库微调模型使用过旧题库，不用于此新测试集的无泄漏模型对比。",
+    "全量语料可参与检索；只有 train 组标签用于新模型训练。",
+    "原始导出缺少页码，引用展示片段编号，不编造页码。"
+  ]
+}

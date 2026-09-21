@@ -1,0 +1,16 @@
+.venv/
+.cache/
+artifacts/
+models/
+config/local.json
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+*.log

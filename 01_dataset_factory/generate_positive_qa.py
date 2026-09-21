@@ -6,7 +6,7 @@ from tqdm import tqdm
 from langchain_openai import ChatOpenAI
 
 # --- 配置区 ---
-DASHSCOPE_API_KEY = "sk-aef2e85b49c44d8990b9d853b6d60e4e" # 请替换为你的真实 API Key
+DASHSCOPE_API_KEY = os.environ.get("RAG_LLM_API_KEY", "")  # 从环境变量读取，禁止硬编码凭据
 BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 MODEL_NAME = "qwen3-max" 
 

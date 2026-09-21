@@ -1,0 +1,11 @@
+{
+  "samples": 904,
+  "negatives_per_query": 2,
+  "source_split": "train",
+  "miner": "base BGE cosine similarity",
+  "exclusions": [
+    "all known positives",
+    "same evidence group",
+    "held-out groups"
+  ]
+}

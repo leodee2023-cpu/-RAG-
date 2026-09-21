@@ -44,7 +44,7 @@ SAMPLE_SIZE = 30
 LOCAL_OLLAMA_MODEL = "qwen3:4b" 
 
 # 4. 裁判模型 (Qwen-Max API)
-QWEN_API_KEY = "sk-aef2e85b49c44d8990b9d853b6d60e4e" 
+QWEN_API_KEY = os.environ.get("RAG_LLM_API_KEY", "")  # 从环境变量读取，禁止硬编码凭据
 QWEN_API_BASE = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 JUDGE_MODEL_NAME = "qwen-max" 
 
